@@ -1,0 +1,10 @@
+langchain-core
+langchain
+langgraph
+langchain_openai
+langchain_community
+langchain_groq
+fastapi
+uvicorn
+watchdog
+langgraph-cli[inmem]
